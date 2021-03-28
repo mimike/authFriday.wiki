@@ -1,1 +1,1 @@
-Welcome to the authFriday wiki!
+Welcome to the Unkobnb wiki. This is an Airbnb clone for travelers to find / reserve bathrooms. My goal is to eventually create a location based bathroom search app for travelers, drivers and any human who has a need for a bathroom. 
