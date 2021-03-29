@@ -8,11 +8,7 @@ GET /
 
 * Will list all the bathroom listings in said city
 
-#### /login THIS WILL BE A MODAL NO NEW ROUTE
-This page displays a login form with email address and password and option to sign up if user doesn't have an account.
+#### /FEED/:id
 
-* GET /login
-* POST /login
+* Will show details of bathroom with reviews/rating and a map image
 
-* GET /demo
-* POST /demo
