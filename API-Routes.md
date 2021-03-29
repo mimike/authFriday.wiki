@@ -1,5 +1,7 @@
 # `API ROUTES`
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for speciic features
+
+
 #### /
 This page displays the home page. 
 The navigation bar will show search bar with location and date and drop down menu to log in or sign up.
