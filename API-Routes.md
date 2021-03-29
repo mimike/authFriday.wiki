@@ -8,7 +8,7 @@ Feed page
   -  Search bar
 
 * shows list of bathrooms
-* shows a map 
+* shows a map
 
 Bathroom page
 * Nav bar component
@@ -16,42 +16,42 @@ Bathroom page
 
 * Pictures of bathroom
 * Title of bathroom and location
-* Description 
-* Amenities 
+* Description
+* Amenities
 * Reviews
-* Reservation 
+* Reservation
+
 
 # `API Routes`
 
 ## Bathroom Route
-   - `/bathroom` 
+   - `/bathroom`
+    - **GET** getting a list of bathrooms
+    - **POST** create a new bathroom
 
-## Map Route 
+  - `/bathroom/:id`
+    - **GET** get description
+    - **PATCH** edit a bathroom
+    - **DELETE** delete a bathroom
+
+## Review Route
+  - `/review`
+    - **GET** getting reviews
+  - `/review/:id`
+    - **GET** get a single review
+    - **PATCH** edit a review
+    - **DELETE** delete a review
+
+
+## Reservation Route
+  - `/reservation`
+    - **GET** get ALL reservations
+    - **POST** post a reservation
+
+  - `/reservation/:id`
+    - **GET** get a single reservation
+    - **DELETE** delete a single reservation
+
+<!-- ## Map Route (Bonus)
  - `/map`
-
-## Reviews Route
-- `
-
-##eservation Route
-
-
-
-This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for specific features
-
-## Feed Page
-# shows list of all bathrooms
-* GET /api/
-
-## Creating a new bathroom
-# logged in user can create/edit/delete bathrooms.
-* POST /api/
-* PUT /api/
-* DELETE /api/
-
-## Reviews
-## A logged in user can create/edit/delete reviews
-* POST /api/
-* PUT /api/
-* DELETE /api/
-
-
+  - **GET** get live interactive google map -->
