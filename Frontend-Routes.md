@@ -10,5 +10,5 @@ GET /
 
 #### /FEED/:id
 
-* Will show details of bathroom with reviews/rating and a map image
+* Will show details of bathroom with reviews/rating and a map image and reservation box. Whether users are logged in or not they will see the same thing. 
 
